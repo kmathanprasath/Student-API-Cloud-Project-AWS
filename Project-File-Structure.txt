@@ -1,0 +1,152 @@
+📦IaC
+ ┣ 📂tf-infra
+ ┃ ┣ 📂compute
+ ┃ ┃ ┣ 📂bastion
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜bastion.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┃ ┗ 📜security_groups.tf
+ ┃ ┃ ┣ 📂connect
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┃ ┣ 📜security_groups.tf
+ ┃ ┃ ┃ ┗ 📜vm_connect.tf
+ ┃ ┃ ┣ 📂nginx
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┃ ┣ 📜security_groups.tf
+ ┃ ┃ ┃ ┗ 📜vm_nginx.tf
+ ┃ ┃ ┣ 📂NLB
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜nlb.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜provider.tf
+ ┃ ┃ ┗ 📂vm_app
+ ┃ ┃ ┃ ┣ 📂app
+ ┃ ┃ ┃ ┃ ┗ 📂student_app
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜go.mod
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜go.sum
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜main.go
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┃ ┣ 📜security_groups.tf
+ ┃ ┃ ┃ ┣ 📜variable.tf
+ ┃ ┃ ┃ ┗ 📜vm_app.tf
+ ┃ ┣ 📂database
+ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┣ 📜db-main.tf
+ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┣ 📜security_groups.tf
+ ┃ ┃ ┣ 📜terraform.tfvars
+ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┣ 📂network
+ ┃ ┃ ┣ 📂vpc_peering
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜peering.tf
+ ┃ ┃ ┃ ┗ 📜provider.tf
+ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┣ 📜network_a.tf
+ ┃ ┃ ┣ 📜network_b.tf
+ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┣ 📂serverless
+ ┃ ┃ ┣ 📂api-gateway
+ ┃ ┃ ┃ ┣ 📜api.tf
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜provider.tf
+ ┃ ┃ ┣ 📂iam-role
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜iam.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜provider.tf
+ ┃ ┃ ┗ 📂lambda
+ ┃ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┃ ┣ 📜lambda.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜provider.tf
+ ┃ ┗ 📂storage
+ ┃ ┃ ┣ 📜backend.tf
+ ┃ ┃ ┣ 📜data.tf
+ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┣ 📜provider.tf
+ ┃ ┃ ┣ 📜s3_bucket.tf
+ ┃ ┃ ┗ 📜variable.tf
+ ┗ 📂tf-infra-modules
+ ┃ ┣ 📂compute
+ ┃ ┃ ┣ 📂ec2
+ ┃ ┃ ┃ ┣ 📜ec2.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┗ 📂load_balancer
+ ┃ ┃ ┃ ┣ 📜nlb.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┣ 📂database
+ ┃ ┃ ┣ 📜db.tf
+ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┣ 📂network
+ ┃ ┃ ┣ 📂gateway
+ ┃ ┃ ┃ ┣ 📂internet-gateway
+ ┃ ┃ ┃ ┃ ┣ 📜igw.tf
+ ┃ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┃ ┗ 📂nat-gateway
+ ┃ ┃ ┃ ┃ ┣ 📜nat.tf
+ ┃ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┣ 📂peering
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜peering.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┣ 📂route-table
+ ┃ ┃ ┃ ┣ 📂private-route-table
+ ┃ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┃ ┣ 📜private-route-table.tf
+ ┃ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┃ ┗ 📂public-route-table
+ ┃ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┃ ┣ 📜public_route-table.tf
+ ┃ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┣ 📂subnet
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜subnet.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┗ 📂vpc
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┣ 📜variable.tf
+ ┃ ┃ ┃ ┗ 📜vpc.tf
+ ┃ ┣ 📂serverless
+ ┃ ┃ ┣ 📂api-gateway
+ ┃ ┃ ┃ ┣ 📜main.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┣ 📂iam-role
+ ┃ ┃ ┃ ┣ 📜main.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┃ ┗ 📂lambda
+ ┃ ┃ ┃ ┣ 📜main.tf
+ ┃ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┃ ┗ 📜variable.tf
+ ┃ ┗ 📂storage
+ ┃ ┃ ┣ 📜output.tf
+ ┃ ┃ ┣ 📜s3_bucket.tf
+ ┃ ┃ ┗ 📜variable.tf
